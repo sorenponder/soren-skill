@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soren Notebook Skill"
+  short_description: "以结构化技术文档风格管理和撰写 Soren 的知识笔记"
+  default_prompt: "Use $soren-notebook-skill to turn these materials into a concise, systematic technical document with core concepts, a minimal working example, and topic-specific details."
