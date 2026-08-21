@@ -1,0 +1,4 @@
+interface:
+  display_name: "China Insider Intelligence"
+  short_description: "Assess Chinese insider reporting and later verification"
+  default_prompt: "Use $china-insider-intelligence to scan and assess recent China insider reporting."
